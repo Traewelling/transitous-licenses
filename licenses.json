@@ -246,6 +246,12 @@
       "attribution_text": "Contains information licensed under the Open Government Licence – City of Ottawa.",
       "url": "https://ottawa.ca/en/city-hall/open-transparent-and-accountable-government/open-data/open-data-licence-version-20"
     },
+    {
+      "identifier": "rtl-terms-of-use",
+      "name": "RTL Open Data Terms of Use",
+      "attribution_text": "Source : Réseau de Transport de Longueuil (RTL)",
+      "url": "https://www.rtl-longueuil.qc.ca/donnees-ouvertes"
+    },
   ],
   "sources": [
     {
@@ -1453,6 +1459,12 @@
       "spdx": null,
       "url": "https://www.octranspo.com/",
       "custom_license": "Open Government Licence – City of Ottawa"
+    },
+    {
+      "file": "ca-qc_RTL.gtfs.zip",
+      "spdx": null,
+      "url": "https://www.rtl-longueuil.qc.ca/transit/latestfeed/RTL.zip",
+      "custom_license": "rtl-terms-of-use"
     }
   ]
 }
