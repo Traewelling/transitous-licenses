@@ -252,6 +252,12 @@
       "attribution_text": "Source : Réseau de Transport de Longueuil (RTL)",
       "url": "https://www.rtl-longueuil.qc.ca/donnees-ouvertes"
     },
+    {
+      "identifier": "stl-terms-of-use",
+      "name": "STL Open Data Terms of Use",
+      "attribution_text": "Source : Société de Transport de Laval (STL)",
+      "url": "https://stlaval.ca/affaires/donnees-ouvertes"
+    }
   ],
   "sources": [
     {
@@ -1465,6 +1471,12 @@
       "spdx": null,
       "url": "https://www.rtl-longueuil.qc.ca/transit/latestfeed/RTL.zip",
       "custom_license": "rtl-terms-of-use"
+    },
+    {
+      "file": "ca-qc_STL.gtfs.zip",
+      "spdx": null,
+      "url": "https://www.stlaval.ca/datas/opendata/GTF_STL.zip",
+      "custom_license": "stl-terms-of-use"
     }
   ]
 }
