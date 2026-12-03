@@ -233,6 +233,24 @@
       "name": "KTDB Copyright Policy",
       "attribution_text": "Source: Korea Transport Database (KTDB)",
       "url": "https://www.ktdb.go.kr/www/contents.do?key=154"
+    },
+    {
+      "identifier": "Open Government Licence – City of Ottawa",
+      "name": "Open Government Licence – City of Ottawa",
+      "attribution_text": "Contains information licensed under the Open Government Licence – City of Ottawa",
+      "url": "https://ottawa.ca/en/city-hall/open-transparent-and-accountable-government/open-data/open-data-licence-version-20"
+    },
+    {
+      "identifier": "rtl-terms-of-use",
+      "name": "RTL Open Data Terms of Use",
+      "attribution_text": "Source : Réseau de Transport de Longueuil (RTL)",
+      "url": "https://www.rtl-longueuil.qc.ca/donnees-ouvertes"
+    },
+    {
+      "identifier": "stl-terms-of-use",
+      "name": "STL Open Data Terms of Use",
+      "attribution_text": "Source : Société de Transport de Laval (STL)",
+      "url": "https://stlaval.ca/affaires/donnees-ouvertes"
     }
   ],
   "sources": [
@@ -1429,6 +1447,24 @@
       "spdx": null,
       "url": "https://crtm.maps.arcgis.com/sharing/rest/content/items/885399f83408473c8d815e40c5e702b7/data",
       "custom_license": "CRTM Madrid"
+    },
+    {
+      "file": "ca-on_OCTranspo.gtfs.zip",
+      "spdx": null,
+      "url": "https://oct-gtfs-emasagcnfmcgeham.z01.azurefd.net/public-access/GTFSExport.zip",
+      "custom_license": "Open Government Licence – City of Ottawa"
+    },
+    {
+      "file": "ca-qc_RTL.gtfs.zip",
+      "spdx": null,
+      "url": "https://www.rtl-longueuil.qc.ca/transit/latestfeed/RTL.zip",
+      "custom_license": "rtl-terms-of-use"
+    },
+    {
+      "file": "ca-qc_STL.gtfs.zip",
+      "spdx": null,
+      "url": "https://www.stlaval.ca/datas/opendata/GTF_STL.zip",
+      "custom_license": "stl-terms-of-use"
     }
   ]
 }
