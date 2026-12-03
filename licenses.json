@@ -465,6 +465,72 @@
       "custom_license": "Mobilitätsverbünde Österreich OG"
     },
     {
+      "file": "at_Fahrplandaten-Verkehrsverbund-Tirol-Flex-2026.gtfs.zip",
+      "spdx": null,
+      "url": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/76/2026/file",
+      "custom_license": "Mobilitätsverbünde Österreich OG"
+    },
+    {
+      "file": "at_Fahrplandaten-Linz-AG-Flex-2026.gtfs.zip",
+      "spdx": null,
+      "url": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/74/2026/file",
+      "custom_license": "Mobilitätsverbünde Österreich OG"
+    },
+    {
+      "file": "at_Fahrplandaten-Verkehrsverbund-Tirol-Flex-2027.gtfs.zip",
+      "spdx": null,
+      "url": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/76/2027/file",
+      "custom_license": "Mobilitätsverbünde Österreich OG"
+    },
+    {
+      "file": "at_Fahrplandaten-Linz-AG-Flex-2027.gtfs.zip",
+      "spdx": null,
+      "url": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/74/2027/file",
+      "custom_license": "Mobilitätsverbünde Österreich OG"
+    },
+    {
+      "file": "at_PTA-Carinthia-Flex-2027.gtfs.zip",
+      "spdx": null,
+      "url": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/78/2027/file",
+      "custom_license": "Mobilitätsverbünde Österreich OG"
+    },
+    {
+      "file": "at_PTA-Eastern-Region-Flex-2027.gtfs.zip",
+      "spdx": null,
+      "url": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/80/2027/file",
+      "custom_license": "Mobilitätsverbünde Österreich OG"
+    },
+    {
+      "file": "at_PTA-Salzburg-Flex-2027.gtfs.zip",
+      "spdx": null,
+      "url": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/73/2027/file",
+      "custom_license": "Mobilitätsverbünde Österreich OG"
+    },
+    {
+      "file": "at_PTA-Styria-Flex-2027.gtfs.zip",
+      "spdx": null,
+      "url": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/79/2027/file",
+      "custom_license": "Mobilitätsverbünde Österreich OG"
+    },
+    {
+      "file": "at_PTA-Upper-Austria-Flex-2027.gtfs.zip",
+      "spdx": null,
+      "url": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/77/2027/file",
+      "custom_license": "Mobilitätsverbünde Österreich OG"
+    },
+    {
+      "file": "at_PTA-Vorarlberg-Flex-2027.gtfs.zip",
+      "spdx": null,
+      "url": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/75/2027/file",
+      "custom_license": "Mobilitätsverbünde Österreich OG"
+    },
+    {
+      "file": "at_Railway-Current-Reference-Data-2027.gtfs.zip",
+      "spdx": null,
+      "url": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/66/2027/file",
+      "custom_license": "Mobilitätsverbünde Österreich OG"
+    },
+    {
       "file": "Linz-AG-2025",
       "spdx": null,
       "url": "https://data.mobilitaetsverbuende.at/api/public/v1/data-sets/69/2025/file",
