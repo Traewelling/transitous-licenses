@@ -897,6 +897,12 @@
       "custom_license": "opentransportdataSwiss"
     },
     {
+      "file": "ch_opentransportdataswiss27.gtfs.zip",
+      "spdx": null,
+      "url": "http://www.sbb.ch/",
+      "custom_license": "opentransportdataSwiss"
+    },
+    {
       "file": "es_Autobús-interurbano-de-Cataluña.gtfs.zip",
       "spdx": null,
       "url": "https://nap.transportes.gob.es/api/Fichero/download/1364",
