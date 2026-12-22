@@ -1431,6 +1431,12 @@
       "custom_license": null
     },
     {
+      "file": "it_Sicilia-Catania-AMTS.gtfs.zip",
+      "spdx": "IODL-2.0",
+      "url": "https://www.amts.ct.it/GTFS/AMTCT.zip",
+      "custom_license": null
+    },
+    {
       "file": "us-wa_Metro-Transit.gtfs.zip",
       "spdx": null,
       "url": "https://www.soundtransit.org/GTFS-KCM/google_transit.zip",
