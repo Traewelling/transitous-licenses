@@ -251,6 +251,18 @@
       "name": "STL Open Data Terms of Use",
       "attribution_text": "Source : Société de Transport de Laval (STL)",
       "url": "https://stlaval.ca/affaires/donnees-ouvertes"
+    },
+    {
+      "identifier": "odot-terms",
+      "name": "ODOT Terms and Guidelines",
+      "attribution_text": null,
+      "url": "https://oregon-gtfs.com/"
+    },
+    {
+      "identifier": "cherriots-dla",
+      "name": "Cherriots Data Licensing Agreement",
+      "attribution_text": "Reproduced with permission granted by the Salem Area Mass Transit District. The information has been provided by means of a nonexclusive, limited, and revocable license granted by the Salem Area Mass Transit District. The Salem Area Mass Transit District does not guarantee the accuracy, adequacy, completeness or usefulness of any information. The Salem Area Mass Transit District provides this information \"AS IS,\" WITHOUT WARRANTY of any kind, express or implied, including but not limited to warranties of MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE, and assumes no responsibility for anyone's use of the information.",
+      "url": "https://www.cherriots.org/datalicense/"
     }
   ],
   "sources": [
@@ -1421,8 +1433,104 @@
     {
       "file": "us-or_C-TRAN.gtfs.zip",
       "spdx": null,
-      "url": "https://www.c-tran.com/images/Google/GoogleTransitUpload.zip",
+      "url": "https://www.c-tran.com/",
       "custom_license": "c-tran-dla"
+    },
+    {
+      "file": "us-or_CanbyAreaTransit.gtfs.zip",
+      "spdx": null,
+      "url": "http://www.trilliumtransit.com/",
+      "custom_license": "odot-terms"
+    },
+    {
+      "file": "us-or_Cherriots.gtfs.zip",
+      "spdx": null,
+      "url": "https://www.cherriots.org/",
+      "custom_license": "cherriots-dla"
+    },
+    {
+      "file": "us-or_SAM.gtfs.zip",
+      "spdx": null,
+      "url": "https://passiotech.com/",
+      "custom_license": "odot-terms"
+    },
+    {
+      "file": "us-or_ClackamasCounty.gtfs.zip",
+      "spdx": null,
+      "url": "https://passiotech.com/",
+      "custom_license": "odot-terms"
+    },
+    {
+      "file": "us-or_ColumbiaAreaTransit.gtfs.zip",
+      "spdx": null,
+      "url": "https://trilliumtransit.com/",
+      "custom_license": "odot-terms"
+    },
+    {
+      "file": "us-or_LTD.gtfs.zip",
+      "spdx": null,
+      "url": "http://www.ltd.org/",
+      "custom_license": "odot-terms"
+    },
+    {
+      "file": "us-or_MultnomahCounty.gtfs.zip",
+      "spdx": null,
+      "url": "http://www.trilliumtransit.com/",
+      "custom_license": "odot-terms"
+    },
+    {
+      "file": "us-or_POINT.gtfs.zip",
+      "spdx": null,
+      "url": "https://oregon-gtfs.trilliumtransit.com/gtfs_data/point-or-us/point-or-us.zip",
+      "custom_license": "odot-terms"
+    },
+    {
+      "file": "us-or_RideConnection.gtfs.zip",
+      "spdx": null,
+      "url": "http://www.trilliumtransit.com/",
+      "custom_license": "odot-terms"
+    },
+    {
+      "file": "us-or_RVTD.gtfs.zip",
+      "spdx": null,
+      "url": "https://gtfs.rvtd.cadavl.com/RVTD/GTFS/GTFS_RVTD.zip",
+      "custom_license": "odot-terms"
+    },
+    {
+      "file": "us-or_SMART.gtfs.zip",
+      "spdx": null,
+      "url": "https://gmvsyncromatics.com/",
+      "custom_license": "odot-terms"
+    },
+    {
+      "file": "us-or_SCTD.gtfs.zip",
+      "spdx": null,
+      "url": "http://www.trilliumtransit.com/",
+      "custom_license": "odot-terms"
+    },
+    {
+      "file": "us-or_SETD.gtfs.zip",
+      "spdx": null,
+      "url": "http://www.trilliumtransit.com/",
+      "custom_license": "odot-terms"
+    },
+    {
+      "file": "us-or_WashingtonPark.gtfs.zip",
+      "spdx": null,
+      "url": "https://trilliumtransit.com/",
+      "custom_license": "odot-terms"
+    },
+    {
+      "file": "us-or_YCTA.gtfs.zip",
+      "spdx": null,
+      "url": "https://www.connexionz.com/",
+      "custom_license": "odot-terms"
+    },
+    {
+      "file": "us-or_Wave.gtfs.zip",
+      "spdx": null,
+      "url": "http://www.trilliumtransit.com/",
+      "custom_license": "odot-terms"
     },
     {
       "file": "it_Liguria-Genova.gtfs.zip",
