@@ -957,6 +957,12 @@
       "custom_license": "TMB Terms and Conditions"
     },
     {
+      "file": "es_Transports-Metropolitans-de-Barcelona-(TMB).gtfs.zip",
+      "spdx": null,
+      "url": "https://www.tmb.cat",
+      "custom_license": "TMB Terms and Conditions"
+    },
+    {
       "file": "us-pa_SEPTA-Bus.gtfs.zip",
       "spdx": null,
       "url": "https://septa.org/",
