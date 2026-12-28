@@ -747,6 +747,18 @@
       "custom_license": "Ustawa o dostępie do informacji publicznej"
     },
     {
+      "file": "pl_Łódź.gtfs.zip",
+      "spdx": null,
+      "url": "https://otwarte.miasto.lodz.pl/",
+      "custom_license": "Ustawa o dostępie do informacji publicznej"
+    },
+    {
+      "file": "pl_Kombus-Kórnik.gtfs.zip",
+      "spdx": null,
+      "url": "https://www.kombus.pl/wp-content/uploads/2025/05/kombus-dane.pdf",
+      "custom_license": "Kombus"
+    },
+    {
       "file": "us-ma_MBTA.gtfs.zip",
       "spdx": null,
       "url": "http://www.mbta.com",
