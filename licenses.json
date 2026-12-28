@@ -802,9 +802,9 @@
     },
     {
       "file": "pl_Grodziskie-Przewozy-Autobusowe.gtfs.zip",
-      "spdx": null,
+      "spdx": "CC0-1.0",
       "url": "https://gpagrodzisk.pl/",
-      "custom_license": "Ustawa o dostępie do informacji publicznej"
+      "custom_license": null
     },
     {
       "file": "pl_Niepołomice.gtfs.zip",
