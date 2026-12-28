@@ -771,6 +771,12 @@
       "custom_license": "Ustawa o dostępie do informacji publicznej"
     },
     {
+      "file": "pl_Zakopane.gtfs.zip",
+      "spdx": null,
+      "url": "https://github.com/sembsa/zakopane-rozklad-jazdy/blob/claude/schedule-maps-integration-dgmu5r/zakopane-gtfs.zip",
+      "custom_license": "Ustawa o dostępie do informacji publicznej"
+    },
+    {
       "file": "pl_Grodziskie-Przewozy-Autobusowe.gtfs.zip",
       "spdx": null,
       "url": "https://gpagrodzisk.pl/",
