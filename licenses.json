@@ -253,7 +253,7 @@
       "url": "https://stlaval.ca/affaires/donnees-ouvertes"
     },
     {
-      "identifier": "odot-terms",
+      "identifier": "no-license-odot",
       "name": "ODOT Terms and Guidelines",
       "attribution_text": null,
       "url": "https://oregon-gtfs.com/"
@@ -1440,7 +1440,7 @@
       "file": "us-or_CanbyAreaTransit.gtfs.zip",
       "spdx": null,
       "url": "http://www.trilliumtransit.com/",
-      "custom_license": "odot-terms"
+      "custom_license": "no-license-odot"
     },
     {
       "file": "us-or_Cherriots.gtfs.zip",
@@ -1452,85 +1452,85 @@
       "file": "us-or_SAM.gtfs.zip",
       "spdx": null,
       "url": "https://passiotech.com/",
-      "custom_license": "odot-terms"
+      "custom_license": "no-license-odot"
     },
     {
       "file": "us-or_ClackamasCounty.gtfs.zip",
       "spdx": null,
       "url": "https://passiotech.com/",
-      "custom_license": "odot-terms"
+      "custom_license": "no-license-odot"
     },
     {
       "file": "us-or_ColumbiaAreaTransit.gtfs.zip",
       "spdx": null,
       "url": "https://trilliumtransit.com/",
-      "custom_license": "odot-terms"
+      "custom_license": "no-license-odot"
     },
     {
       "file": "us-or_LTD.gtfs.zip",
       "spdx": null,
       "url": "http://www.ltd.org/",
-      "custom_license": "odot-terms"
+      "custom_license": "no-license-odot"
     },
     {
       "file": "us-or_MultnomahCounty.gtfs.zip",
       "spdx": null,
       "url": "http://www.trilliumtransit.com/",
-      "custom_license": "odot-terms"
+      "custom_license": "no-license-odot"
     },
     {
       "file": "us-or_POINT.gtfs.zip",
       "spdx": null,
       "url": "https://oregon-gtfs.trilliumtransit.com/gtfs_data/point-or-us/point-or-us.zip",
-      "custom_license": "odot-terms"
+      "custom_license": "no-license-odot"
     },
     {
       "file": "us-or_RideConnection.gtfs.zip",
       "spdx": null,
       "url": "http://www.trilliumtransit.com/",
-      "custom_license": "odot-terms"
+      "custom_license": "no-license-odot"
     },
     {
       "file": "us-or_RVTD.gtfs.zip",
       "spdx": null,
       "url": "https://gtfs.rvtd.cadavl.com/RVTD/GTFS/GTFS_RVTD.zip",
-      "custom_license": "odot-terms"
+      "custom_license": "no-license-odot"
     },
     {
       "file": "us-or_SMART.gtfs.zip",
       "spdx": null,
       "url": "https://gmvsyncromatics.com/",
-      "custom_license": "odot-terms"
+      "custom_license": "no-license-odot"
     },
     {
       "file": "us-or_SCTD.gtfs.zip",
       "spdx": null,
       "url": "http://www.trilliumtransit.com/",
-      "custom_license": "odot-terms"
+      "custom_license": "no-license-odot"
     },
     {
       "file": "us-or_SETD.gtfs.zip",
       "spdx": null,
       "url": "http://www.trilliumtransit.com/",
-      "custom_license": "odot-terms"
+      "custom_license": "no-license-odot"
     },
     {
       "file": "us-or_WashingtonPark.gtfs.zip",
       "spdx": null,
       "url": "https://trilliumtransit.com/",
-      "custom_license": "odot-terms"
+      "custom_license": "no-license-odot"
     },
     {
       "file": "us-or_YCTA.gtfs.zip",
       "spdx": null,
       "url": "https://www.connexionz.com/",
-      "custom_license": "odot-terms"
+      "custom_license": "no-license-odot"
     },
     {
       "file": "us-or_Wave.gtfs.zip",
       "spdx": null,
       "url": "http://www.trilliumtransit.com/",
-      "custom_license": "odot-terms"
+      "custom_license": "no-license-odot"
     },
     {
       "file": "it_Liguria-Genova.gtfs.zip",
