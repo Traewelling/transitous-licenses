@@ -251,6 +251,12 @@
       "name": "STL Open Data Terms of Use",
       "attribution_text": "Source : Société de Transport de Laval (STL)",
       "url": "https://stlaval.ca/affaires/donnees-ouvertes"
+    },
+    {
+      "identifier": "Dane Rozkładowe ZTM Warszawa",
+      "name": "Dane Rozkładowe ZTM Warszawa",
+      "attribution_text": "Data provided by: Zarząd Transportu Miejskiego w Warszawie, Bus shapes based on data from: © OpenStreetMap contributors (under ODbL license)",
+      "url": "https://www.ztm.waw.pl/pliki-do-pobrania/dane-rozkladowe/"
     }
   ],
   "sources": [
@@ -733,6 +739,12 @@
       "spdx": null,
       "url": "http://ztp.krakow.pl/",
       "custom_license": "Ustawa o dostępie do informacji publicznej"
+    },
+    {
+      "file": "pl_Warszawa.gtfs.zip",
+      "spdx": null,
+      "url": "https://mkuran.pl/gtfs/",
+      "custom_license": "Dane Rozkładowe ZTM Warszawa"
     },
     {
       "file": "us-ma_MBTA.gtfs.zip",
