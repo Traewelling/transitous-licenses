@@ -91,6 +91,12 @@
       "url": "https://bip.plk-sa.pl/ponowne-wykorzystywanie"
     },
     {
+      "identifier": "Kombus",
+      "name": "Zasady korzystania z danych udostępnianych przez KPA Kombus",
+      "attribution_text": "Źródło: KPA Kombus",
+      "url": "https://www.kombus.pl/wp-content/uploads/2025/05/kombus-dane.pdf"
+    },
+    {
       "identifier": "WMATA Transit Data Terms of Use",
       "name": "Washington Metropolitan Area Transit Authority (WMATA)",
       "attribution_text": null,
@@ -750,6 +756,60 @@
       "file": "pl_ZTP-Kraków-T.gtfs.zip",
       "spdx": null,
       "url": "http://ztp.krakow.pl/",
+      "custom_license": "Ustawa o dostępie do informacji publicznej"
+    },
+    {
+      "file": "pl_Kielce.gtfs.zip",
+      "spdx": null,
+      "url": "https://bipum.kielce.eu/udostepnianie-informacji-publicznych/ponowne-wykorzystywanie-informacji-sektora-publicznego.html",
+      "custom_license": "Ustawa o dostępie do informacji publicznej"
+    },
+    {
+      "file": "pl_Koleje-Małopolskie-ald.gtfs.zip",
+      "spdx": null,
+      "url": "https://bip.malopolska.pl/malopolskiekoleje,p,YWN0aXZlOjI5MzQxNjc.html",
+      "custom_license": "Ustawa o dostępie do informacji publicznej"
+    },
+    {
+      "file": "pl_Łódź.gtfs.zip",
+      "spdx": null,
+      "url": "https://otwarte.miasto.lodz.pl/",
+      "custom_license": "Ustawa o dostępie do informacji publicznej"
+    },
+    {
+      "file": "pl_Kombus-Kórnik.gtfs.zip",
+      "spdx": null,
+      "url": "https://www.kombus.pl/wp-content/uploads/2025/05/kombus-dane.pdf",
+      "custom_license": "Kombus"
+    },
+    {
+      "file": "pl_Krosno.gtfs.zip",
+      "spdx": null,
+      "url": "https://mks.ekrosno.pl",
+      "custom_license": "Ustawa o dostępie do informacji publicznej"
+    },
+    {
+      "file": "pl_Tarnów.gtfs.zip",
+      "spdx": null,
+      "url": "https://komunikacja.tarnow.pl/rozklady-jazdy/gtfs-info/",
+      "custom_license": "Ustawa o dostępie do informacji publicznej"
+    },
+    {
+      "file": "pl_Zakopane.gtfs.zip",
+      "spdx": null,
+      "url": "https://github.com/sembsa/zakopane-rozklad-jazdy/blob/claude/schedule-maps-integration-dgmu5r/zakopane-gtfs.zip",
+      "custom_license": "Ustawa o dostępie do informacji publicznej"
+    },
+    {
+      "file": "pl_Grodziskie-Przewozy-Autobusowe.gtfs.zip",
+      "spdx": "CC0-1.0",
+      "url": "https://gpagrodzisk.pl/",
+      "custom_license": null
+    },
+    {
+      "file": "pl_Niepołomice.gtfs.zip",
+      "spdx": null,
+      "url": "https://www.niepolomice.eu/mobilnosc/zmiana-rozkladu-jazdy-linii-t-oraz-dostep-do-danych-gtfs/",
       "custom_license": "Ustawa o dostępie do informacji publicznej"
     },
     {
