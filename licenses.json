@@ -793,6 +793,8 @@
       "spdx": null,
       "url": "https://www.niepolomice.eu/mobilnosc/zmiana-rozkladu-jazdy-linii-t-oraz-dostep-do-danych-gtfs/",
       "custom_license": "Ustawa o dostępie do informacji publicznej"
+    },
+    {
       "file": "pl_Warszawa.gtfs.zip",
       "spdx": null,
       "url": "https://mkuran.pl/gtfs/",
