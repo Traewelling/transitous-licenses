@@ -91,6 +91,12 @@
       "url": "https://bip.plk-sa.pl/ponowne-wykorzystywanie"
     },
     {
+      "identifier": "Kombus",
+      "name": "Zasady korzystania z danych udostępnianych przez KPA Kombus",
+      "attribution_text": "Źródło: KPA Kombus",
+      "url": "https://www.kombus.pl/wp-content/uploads/2025/05/kombus-dane.pdf"
+    },
+    {
       "identifier": "WMATA Transit Data Terms of Use",
       "name": "Washington Metropolitan Area Transit Authority (WMATA)",
       "attribution_text": null,
