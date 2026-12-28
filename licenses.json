@@ -257,7 +257,12 @@
       "name": "Dane Rozkładowe ZTM Warszawa",
       "attribution_text": "Data provided by: Zarząd Transportu Miejskiego w Warszawie, Bus shapes based on data from: © OpenStreetMap contributors (under ODbL license)",
       "url": "https://www.ztm.waw.pl/pliki-do-pobrania/dane-rozkladowe/"
-    }
+    },
+    {
+      "identifier": "Italian Open Data Licence 2.0",
+      "name": null,
+      "attribution_text": null,
+      "url": "https://www.dati.gov.it/iodl/2.0"
   ],
   "sources": [
     {
