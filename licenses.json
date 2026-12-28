@@ -269,7 +269,12 @@
       "name": "Dane Rozkładowe ZTM Warszawa",
       "attribution_text": "Data provided by: Zarząd Transportu Miejskiego w Warszawie, Bus shapes based on data from: © OpenStreetMap contributors (under ODbL license)",
       "url": "https://www.ztm.waw.pl/pliki-do-pobrania/dane-rozkladowe/"
-    }
+    },
+    {
+      "identifier": "Italian Open Data Licence 2.0",
+      "name": null,
+      "attribution_text": null,
+      "url": "https://www.dati.gov.it/iodl/2.0"
   ],
   "sources": [
     {
@@ -1555,6 +1560,24 @@
       "spdx": "CC-BY-4.0",
       "url": "http://opendatagoogletransit.comune.genova.it/downloads/google_transit.zip",
       "custom_license": null
+    },
+    {
+      "file": "it_Sicilia-Catania-AMTS.gtfs.zip",
+      "spdx": null,
+      "url": "https://www.amts.ct.it/GTFS/AMTCT.zip",
+      "custom_license": "Italian Open Data Licence 2.0"
+    },
+    {
+      "file": "it_Calabria-CORE.gtfs.zip",
+      "spdx": null,
+      "url": "https://mobilita.regione.calabria.it/",
+      "custom_license": "Italian Open Data Licence 2.0"
+    },
+    {
+      "file": "it_Lombardia-Autolinee-Varesine.gtfs.zip",
+      "spdx": null,
+      "url": "http://www.varesine.it/",
+      "custom_license": "Italian Open Data Licence 2.0"
     },
     {
       "file": "us-wa_Metro-Transit.gtfs.zip",
