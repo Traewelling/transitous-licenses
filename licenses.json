@@ -1432,27 +1432,21 @@
     },
     {
       "file": "it_Sicilia-Catania-AMTS.gtfs.zip",
-      "spdx": "IODL-2.0",
+      "spdx": null,
       "url": "https://www.amts.ct.it/GTFS/AMTCT.zip",
-      "custom_license": null
+      "custom_license": "Italian Open Data Licence 2.0"
     },
     {
       "file": "it_Calabria-CORE.gtfs.zip",
-      "spdx": "IODL-2.0",
+      "spdx": null,
       "url": "https://mobilita.regione.calabria.it/",
-      "custom_license": null
+      "custom_license": "Italian Open Data Licence 2.0"
     },
     {
       "file": "it_Lombardia-Autolinee-Varesine.gtfs.zip",
-      "spdx": "IODL-2.0",
+      "spdx": null,
       "url": "http://www.varesine.it/",
-      "custom_license": null
-    },
-    {
-      "file": "it_Sicilia-Catania-AMTS.gtfs.zip",
-      "spdx": "IODL-2.0",
-      "url": "https://www.amts.ct.it/GTFS/AMTCT.zip",
-      "custom_license": null
+      "custom_license": "Italian Open Data Licence 2.0"
     },
     {
       "file": "us-wa_Metro-Transit.gtfs.zip",
