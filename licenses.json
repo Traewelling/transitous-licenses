@@ -759,6 +759,24 @@
       "custom_license": "Kombus"
     },
     {
+      "file": "pl_Krosno.gtfs.zip",
+      "spdx": null,
+      "url": "https://mks.ekrosno.pl",
+      "custom_license": "Ustawa o dostępie do informacji publicznej"
+    },
+    {
+      "file": "pl_Tarnów.gtfs.zip",
+      "spdx": null,
+      "url": "https://komunikacja.tarnow.pl/rozklady-jazdy/gtfs-info/",
+      "custom_license": "Ustawa o dostępie do informacji publicznej"
+    },
+    {
+      "file": "pl_Grodziskie-Przewozy-Autobusowe.gtfs.zip",
+      "spdx": null,
+      "url": "https://gpagrodzisk.pl/",
+      "custom_license": "Ustawa o dostępie do informacji publicznej"
+    },
+    {
       "file": "us-ma_MBTA.gtfs.zip",
       "spdx": null,
       "url": "http://www.mbta.com",
