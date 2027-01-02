@@ -1663,6 +1663,18 @@
       "spdx": null,
       "url": "https://www.stlaval.ca/datas/opendata/GTF_STL.zip",
       "custom_license": "stl-terms-of-use"
+    },
+    {
+      "file": "es_Consorcio-Regional-de-Transportes-de-Madrid-CRTM-L.gtfs.zip",
+      "spdx": null,
+      "url": "https://www.crtm.es",
+      "custom_license": "CRTM Madrid"
+    },
+    {
+      "file": "es_Consorcio-Regional-de-Transportes-de-Madrid.gtfs.zip",
+      "spdx": null,
+      "url": "https://www.crtm.es",
+      "custom_license": "CRTM Madrid"
     }
   ]
 }
