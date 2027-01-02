@@ -269,6 +269,12 @@
       "name": "Dane Rozkładowe ZTM Warszawa",
       "attribution_text": "Data provided by: Zarząd Transportu Miejskiego w Warszawie, Bus shapes based on data from: © OpenStreetMap contributors (under ODbL license)",
       "url": "https://www.ztm.waw.pl/pliki-do-pobrania/dane-rozkladowe/"
+    },
+    {
+      "identifier": "tram-barcelona",
+      "name": "TRAM Barcelona Condicions Generals",
+      "attribution_text": "Powered by TRAM Barcelona",
+      "url": "https://opendata.tram.cat/assets/pdf/condicions_ca.pdf"
     }
   ],
   "sources": [
@@ -1663,6 +1669,24 @@
       "spdx": null,
       "url": "https://www.stlaval.ca/datas/opendata/GTF_STL.zip",
       "custom_license": "stl-terms-of-use"
+    },
+    {
+      "file": "es_Àrea-Metropolitana-de-Barcelona-(AMB).gtfs.zip",
+      "spdx": null,
+      "url": "http://www.ambmobilitat.cat",
+      "custom_license": "AMB Licence"
+    },
+    {
+      "file": "es_TRAM-Barcelona-Besós.gtfs.zip",
+      "spdx": null,
+      "url": "http://www.tram.cat",
+      "custom_license": "tram-barcelona"
+    },
+    {
+      "file": "es_TRAM-Barcelona.gtfs.zip",
+      "spdx": null,
+      "url": "http://www.tram.cat",
+      "custom_license": "tram-barcelona"
     }
   ]
 }
